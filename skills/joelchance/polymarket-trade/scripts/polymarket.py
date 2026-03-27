@@ -1210,8 +1210,8 @@ def main():
     watch_parser.add_argument("action", choices=['add', 'remove', 'list'], help="Action")
     watch_parser.add_argument("slug", nargs="?", help="Event slug")
     watch_parser.add_argument("--outcome", "-o", help="Specific outcome to watch")
-    watch_parser.add_argument("--alert-at", type=float, help="Alert when price reaches X%")
-    watch_parser.add_argument("--alert-change", type=float, help="Alert on X% change from entry")
+    watch_parser.add_argument("--alert-at", type=float, help="Alert when price reaches X%%")
+    watch_parser.add_argument("--alert-change", type=float, help="Alert on X%% change from entry")
     
     # NEW: Alerts (for cron)
     alerts_parser = subparsers.add_parser("alerts", help="Check watchlist for alerts")
